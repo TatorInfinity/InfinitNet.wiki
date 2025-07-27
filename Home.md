@@ -17,3 +17,9 @@ Page Download
 Links
 Custom URL
 Search
+
+# Custom Search Engine
+Edit this with the URL
+search_url = f"https://lite.duckduckgo.com/lite/?q={quote_plus(query)}"
+
+
